@@ -1,7 +1,3 @@
-# LEGAL DISCLAIMER: This tools is developed strictly for educational purposes
-# and authorized security testing. Unauthorized scanning of networks or systems is illegal.
-
-
 # Cybersec Tools
 
 A lightweight collection of Python-based network reconnaissance and security auditing utilities built using Python's standard library.
@@ -20,3 +16,7 @@ Scans common critical TCP ports on a target IPv4 address or hostname and perform
 **Usage:**
 ```bash
 python port_scanner.py
+```
+
+## Legal Disclaimer
+These tools are developed strictly for educational purposes and authorized security testing. Unauthorized scanning of networks or systems is illegal.
