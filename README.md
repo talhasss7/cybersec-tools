@@ -1,6 +1,6 @@
 # Cybersec Tools
 
-A lightweight collection of Python-based network reconnaissance and security auditing utilities built using Python's standard library.
+A lightweight collection of Python-based network reconnaissance, cryptography, and defensive security auditing utilities built using Python's standard library.
 
 ## Tools
 
@@ -33,6 +33,37 @@ Evaluates password strength using bit entropy calculations, estimates offline GP
 **Usage:**
 ```bash
 python password_analyzer.py
+```
+
+---
+
+### 3. SOC Authentication Log Analyzer (`log_analyzer.py`)
+Parses SSH/system authentication logs to detect brute-force login attempts, flag suspicious IP addresses exceeding thresholds, and identify targeted usernames.
+
+**Features:**
+- Regex-based failed login extraction
+- Configurable brute-force alert threshold
+- Top targeted username ranking
+- Built-in sample log generator for offline testing
+
+**Usage:**
+```bash
+python log_analyzer.py
+```
+
+---
+
+### 4. File Integrity Monitor (`fim.py`)
+Computes SHA-256 cryptographic hashes for all files in a directory to establish a trusted baseline and detect unauthorized modifications, additions, or deletions.
+
+**Features:**
+- Chunked SHA-256 hashing (`hashlib`) for memory efficiency
+- JSON-based baseline storage
+- Instant detection of modified, newly created, and deleted files
+
+**Usage:**
+```bash
+python fim.py
 ```
 
 ## Legal Disclaimer
