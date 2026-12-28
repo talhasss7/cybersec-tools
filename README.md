@@ -2,6 +2,12 @@
 
 A lightweight collection of Python-based network reconnaissance, cryptography, web auditing, and defensive security utilities built entirely using Python's standard library.
 
+## Quick Start (Unified CLI)
+Launch all tools from a single interactive menu:
+```bash
+python toolkit.py
+```
+
 ## Tools
 
 ### 1. Multi-Threaded TCP Port Scanner (`port_scanner.py`)
