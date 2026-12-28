@@ -1,17 +1,16 @@
 # Cybersec Tools
 
-A lightweight collection of Python-based network reconnaissance, cryptography, and defensive security auditing utilities built using Python's standard library.
+A lightweight collection of Python-based network reconnaissance, cryptography, web auditing, and defensive security utilities built entirely using Python's standard library.
 
 ## Tools
 
 ### 1. Multi-Threaded TCP Port Scanner (`port_scanner.py`)
-Scans common critical TCP ports on a target IPv4 address or hostname and performs basic service banner grabbing.
+Scans common critical TCP ports on a target IPv4 address or hostname and performs service banner grabbing.
 
 **Features:**
 - Concurrent scanning via `ThreadPoolExecutor`
 - Automatic service identification (`getservbyport`)
 - Service banner & HTTP `Server` header extraction
-- Zero external dependencies (Python 3.10+ standard library only)
 
 **Usage:**
 ```bash
@@ -64,6 +63,36 @@ Computes SHA-256 cryptographic hashes for all files in a directory to establish 
 **Usage:**
 ```bash
 python fim.py
+```
+
+---
+
+### 5. HTTP Security Header Auditor (`web_header_auditor.py`)
+Inspects target web applications for missing defensive HTTP response headers and server version information leakage.
+
+**Features:**
+- Audits HSTS, CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, and Permissions-Policy
+- Flags exposed `Server` and `X-Powered-By` headers
+- Calculates an overall security header posture score
+
+**Usage:**
+```bash
+python web_header_auditor.py
+```
+
+---
+
+### 6. Multi-Threaded Subdomain Enumerator (`subdomain_enumerator.py`)
+Discovers active subdomains for a target root domain via concurrent DNS resolution using a built-in or custom wordlist.
+
+**Features:**
+- Fast concurrent DNS lookups via `ThreadPoolExecutor`
+- Built-in common infrastructure wordlist + custom wordlist support
+- Direct IPv4 resolution mapping
+
+**Usage:**
+```bash
+python subdomain_enumerator.py
 ```
 
 ## Legal Disclaimer
